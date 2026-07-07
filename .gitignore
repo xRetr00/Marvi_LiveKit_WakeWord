@@ -1,0 +1,10 @@
+.venv/
+data/
+*.log
+
+*.csv
+*.xlsx
+*.zip
+*.tar.gz
+*.pyc
+__pycache__/
