@@ -61,10 +61,3 @@ batch_n_per_class:
   adversarial_negative: 50
   ACAV100M_sample: 1024
   background_noise: 50
-
-# --- Augmentation -----------------------------------------------------------
-# OPTIONAL (leave empty to skip recording): later, drop 16 kHz mono WAVs of your
-# own room/fan/TV/door here and it will learn YOUR exact environment as negative.
-augmentation:
-  background_paths: []
-  # - ./data/my-room-noise

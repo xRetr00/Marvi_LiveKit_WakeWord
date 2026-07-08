@@ -8,3 +8,4 @@ data/
 *.tar.gz
 *.pyc
 __pycache__/
+output/
